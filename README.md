@@ -53,11 +53,11 @@ Other Interests: AI Integration, Automation, Cybersecurity, API Development
 
 Some areas I actively work on and explore:
 
-- Business Management Systems:** CRM platforms, admin dashboards and workflow management.
-- Healthcare Technology:** Emergency medical coordination and management applications.
-- AI-Powered Applications:** Voice-based interactions, intelligent automation and AI integrations.
-- Restaurant Management Solutions:** Ordering systems, chef portals, delivery applications and business dashboards.
-- Full Stack Applications:** Scalable web applications with modern frontend and backend technologies.
+- Business Management Systems: CRM platforms, admin dashboards and workflow management.
+- Healthcare Technology: Emergency medical coordination and management applications.
+- AI-Powered Applications: Voice-based interactions, intelligent automation and AI integrations.
+- Restaurant Management Solutions: Ordering systems, chef portals, delivery applications and business dashboards.
+- Full Stack Applications:Scalable web applications with modern frontend and backend technologies.
 
 📈 Currently Learning
 
