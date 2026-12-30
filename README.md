@@ -1,99 +1,79 @@
 👋 Hi, I'm Allen Jesvin Raj
-💻 Java Developer | Full Stack Developer | Cybersecurity Enthusiast
 
-  
+💻 Associate Software Developer @ Prisim | Full Stack Developer | Java Developer
 
+Building practical software solutions, scalable web applications and intelligent business automation systems🚀 About Me
 
-🚀 About Me
-I'm a passionate software developer and cybersecurity enthusiast who enjoys building practical applications and exploring modern technologies.
+I'm an Associate Software Developer at Prisim, passionate about developing modern software applications and solving real-world business problems through technology.
 
-🔭 Currently working on Full Stack & Software Development projects
-🌱 Learning Spring Boot, Advanced Java, Python & Cybersecurity
-🔐 Interested in Cybersecurity, SOC Analysis & Secure Applications
-💡 Interested in AI, Automation & Web Technologies
-🧑‍💻 Passionate about solving real-world problems through technology
-📚 Always learning and improving my technical skills
+My work and interests revolve around:
 
+- 💻 Developing full-stack web applications and business management systems.
+- 📊 Building interactive admin dashboards, CRM platforms and management portals.
+- 🔗 Integrating third-party APIs, databases and external services.
+- 🤖 Exploring AI-powered applications, workflow automation and voice-based solutions.
+- ☁️ Working with modern backend technologies, cloud platforms and deployment tools.
+- 🔐 Exploring cybersecurity, application security and network technologies.
 
-🛠️ Skills & Technologies
-👨‍💻 Programming
+Currently focusing on improving my expertise in Java, Spring Boot, Full Stack Development, DevOps and AI integration.
 
+💼 Professional Experience
 
+Associate Software Developer | Prisim
 
-🌐 Web Development
+Working on software development projects focused on building digital solutions for businesses.
 
+Key Areas of Work:
 
+- Developing and maintaining web-based applications.
+- Building responsive frontend interfaces and backend functionalities.
+- Developing admin dashboards and CRM-based management systems.
+- Implementing database structures and API integrations.
+- Working on business process automation and third-party service integrations.
+- Collaborating with team members to develop and improve software solutions.
+- Exploring AI-powered features and modern software development technologies.
 
-🗄️ Database
+🛠️ Technical Skills
 
+Programming: Java, Python, JavaScript, TypeScript
 
+Frontend: React.js, HTML5, CSS3, Tailwind CSS, Bootstrap
 
-🔐 Cybersecurity
+Backend: Spring Boot, Flask, REST APIs
 
-🛡️ Cybersecurity Fundamentals
-🔎 SOC Analysis
-📊 Log Analysis
-🐧 Linux
-🌐 Network Security
-🔐 Secure Application Development
-🔍 Security Monitoring
+Database: PostgreSQL, Supabase, SQLite
 
-🔧 Tools
+cloud & Deployment: AWS, Vercel, Hostinger
 
+Development Tools: Git, GitHub, VS Code, Android Studio
 
+Other Interests: AI Integration, Automation, Cybersecurity, API Development
 
+🚀 Projects & Development Interests
 
-🚀 Featured Projects
-📍 GeoFence Attendance Management System
-A location-based attendance management system designed to manage employee attendance using geofencing and verification.
-Focus: Attendance • Location Tracking • Web Development
+Some areas I actively work on and explore:
 
-⏱️ Attendance & Overtime Calculation
-A web-based application designed to calculate employee attendance and overtime efficiently.
-Technologies: HTML • CSS • JavaScript
-🔗 View Project
+- Business Management Systems:** CRM platforms, admin dashboards and workflow management.
+- Healthcare Technology:** Emergency medical coordination and management applications.
+- AI-Powered Applications:** Voice-based interactions, intelligent automation and AI integrations.
+- Restaurant Management Solutions:** Ordering systems, chef portals, delivery applications and business dashboards.
+- Full Stack Applications:** Scalable web applications with modern frontend and backend technologies.
 
-📜 Certification
-🏆 Oracle Certified Associate – Java (OCA)
+📈 Currently Learning
 
-📊 GitHub Stats
+- Advanced Java & Spring Boot
+- System Design & Backend Architecture
+- DevOps & Cloud Technologies
+- Application Security & Cybersecurity
+- AI Integration and Automation
 
-  
-  
+🤝 Let's Connect
 
+Interested in collaborating on software development, AI-powered applications, automation and innovative technology projects.
 
-  
+- GitHub: https://github.com/allenjesvinraj14
+- LinkedIn: https://www.linkedin.com/in/allenjesvin-raj
 
+---
 
-🎯 2026 Goals
-
-🚀 Become a professional Full Stack Developer
-☕ Master Java & Spring Boot
-🐍 Improve Python development
-🔐 Build practical Cybersecurity projects
-🤖 Explore AI & Automation
-🌎 Contribute to Open Source
-💼 Build production-ready applications
-
-
-🤝 Connect With Me
-
-
-
-
-
-
-
-
-
-💭 Developer Mindset
-
-"Build. Learn. Secure. Repeat."
-
-
-
-  
-
-
-  ⭐ Thanks for visiting my profile!
-
+**"Turning ideas into functional software, one project at a time."** 🚀
